@@ -1,1 +1,1 @@
-Welcome to the card-collector wiki!
+Welcome to Sevens on the Stack's CSE 110 Card Collector project!
