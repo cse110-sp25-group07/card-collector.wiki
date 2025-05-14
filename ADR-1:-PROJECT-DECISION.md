@@ -1,4 +1,4 @@
-ADR 1: PROJECT DECISION
+# ADR 1: PROJECT DECISION
 
 **Status:** Accepted
 
