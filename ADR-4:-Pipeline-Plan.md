@@ -7,10 +7,10 @@
 ## Context  
 The team needs to set up a robust development pipeline for the project. The goal is to ensure that code is thoroughly reviewed, tested, and formatted before merging into the main branch. In the first phase, we want to enforce code quality, maintain consistency, and prevent bugs. We also want to allow for manual code review to ensure good practices. In Phase 2, we'll expand our testing to include end-to-end (e2e) tests for components.
 
-
 ## Decision  
 ### Pipeline Phase 1
 Pull Request Approval: One person is required to approve a pull request (PR) before merging.
+
 Code Review: Other team members will review the code for quality and provide comments to improve it.
 
 Testing:
@@ -19,19 +19,15 @@ Testing:
 - Prettier Check: To maintain consistent file formatting.
 
 ### Pipeline Phase 2
-- Update Jest Tests: Expand testing coverage.
-
+Update Jest Tests: Expand testing coverage.
 
 End-to-End Testing (e2e): Introduce e2e testing for components to verify the full system's functionality.
 
-
 ## Consequences  
-
-Pros:
-
-Reviews will improve collaboration and code quality
-Using Jest for function tests and ESLint/Prettier will help catch bugs early and maintain clean code
+Pros
+- Reviews will improve collaboration and code quality
+- Using Jest for function tests and ESLint/Prettier will help catch bugs early and maintain clean code
 
 Cons:
-Team members will need to be diligent in following the process to avoid delays
-Process will slow down development in the short term due to the additional review and testing steps
+- Team members will need to be diligent in following the process to avoid delays
+- Process will slow down development in the short term due to the additional review and testing steps
