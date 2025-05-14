@@ -14,4 +14,6 @@ Please remember to adhere to our agreed upon [Group Contract](https://github.com
 
 [ADR 4: Pipeline Plan](https://github.com/cse110-sp25-group07/card-collector/wiki/ADR-4:-Pipeline-Plan)
 
+[ADR 5: Project Specifications]()
+
 ## Meeting Notes
