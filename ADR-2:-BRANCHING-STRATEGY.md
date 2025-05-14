@@ -1,5 +1,3 @@
-BRANCHING STRATEGY (use feature branching)
-
 # ADR 2: BRANCHING STRATEGY
 
 **Status:** [Accepted / **Proposed** / Deprecated]  
