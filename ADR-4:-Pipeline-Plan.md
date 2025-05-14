@@ -28,6 +28,6 @@ Pros
 - Reviews will improve collaboration and code quality
 - Using Jest for function tests and ESLint/Prettier will help catch bugs early and maintain clean code
 
-Cons:
+Cons
 - Team members will need to be diligent in following the process to avoid delays
 - Process will slow down development in the short term due to the additional review and testing steps
