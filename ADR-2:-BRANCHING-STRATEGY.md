@@ -1,7 +1,9 @@
 # ADR 2: BRANCHING STRATEGY
 
-**Status:** [Accepted / **Proposed** / Deprecated]  
-**Date:** 2025-05-11  
+**Status:** [Accepted / **Proposed** / Deprecated]
+
+**Date:** 2025-05-11
+
 **Deciders:** All members
 
 ## Context  
