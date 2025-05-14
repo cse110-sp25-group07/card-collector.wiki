@@ -1,4 +1,4 @@
-# ADR 2: BRANCHING STRATEGY
+# ADR 2: Branching Strategy
 
 **Status:** [Accepted / **Proposed** / Deprecated]
 
