@@ -1,6 +1,9 @@
 ## Team
 Welcome to CSE 110 team 7 Sevens on the Stack's Card Collector project wiki! Please remember to adhere to our agreed upon [Group Contract](https://github.com/cse110-sp25-group07/card-collector/wiki/Group-Contract).
 
+## Google Drive of Documentation and Meeting Minutes
+[Google Drive](https://drive.google.com/drive/folders/1Kwn6_i2cKntQoRwrH4GlT21qZpNuRaqr?usp=sharing)
+
 ## Project Wireframe and Diagrams
 [Miro Board](https://miro.com/app/board/uXjVI42tYcg=/?share_link_id=273555149689)
 
